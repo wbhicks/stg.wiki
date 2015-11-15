@@ -1,7 +1,5 @@
 Welcome to the stg wiki!
 
-Hello world
-
 ---
 
 ![A sunflower](http://drive.google.com/uc?export=view&id=0B-kEwW9ds1hxTUllZkotNTQ1ZTg)

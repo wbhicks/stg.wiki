@@ -1,4 +1,4 @@
-Welcome to the stg wiki! TestTopic
+Welcome to the stg wiki! 1: [TestTopic]  2: [[TestTopic]]
 
 ---
 
@@ -9,4 +9,3 @@ http://www.geograph.org.uk/photo/564737
 Copyright Steve Fareham and licensed for reuse under this [Creative Commons Licence](http://creativecommons.org/licenses/by-sa/2.0/).
 
 ---
-
